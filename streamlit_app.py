@@ -110,6 +110,14 @@ if quick or typed:
     send(quick or typed)
     st.rerun()
 
+with st.expander("How well does it work?"):
+    st.markdown(
+        "On 143 held-out test messages, intent classification is **81.8% accurate** (macro F1 0.836), "
+        "and it declines **90%** of off-topic messages instead of guessing. Retrieval ranks the right "
+        "knowledge-base passage first for **90%** of 30 test questions. Method and caveats: "
+        f"[evaluation in the README]({REPO}#evaluation)."
+    )
+
 st.caption(
     "For education and self-reflection only. Not medical advice; it does not diagnose or treat "
     "any condition. This demo runs the project's standalone scikit-learn engine; the repo also "

@@ -10,6 +10,12 @@ nlu:
     - good morning
     - hello bot
     - good evening
+    - hi there bot
+    - hey, how are you
+    - good day
+    - hi friend
+    - howdy
+    - hello, is this the dosha bot
 
 - intent: goodbye
   examples: |
@@ -19,6 +25,16 @@ nlu:
     - thanks bye
     - that is all
     - im done
+    - bye for now
+    - thanks, see you
+    - goodnight bot
+    - take care, bye
+    - talk to you later
+    - signing off now
+    - thanks for your help, bye
+    - we're done here
+    - ok that's all
+    - have a good day
 
 - intent: start_assessment
   examples: |
@@ -49,6 +65,11 @@ nlu:
     - difference between [vata](dosha) and [pitta](dosha)
     - characteristics of [kaff](dosha)
     - how is prakriti assessed
+    - how does vata affect the mind
+    - mental traits of pitta
+    - what happens when kapha is aggravated
+    - qualities of vata dosha
+    - what does kapha govern in the body
 
 - intent: ask_recommendation
   examples: |
@@ -75,6 +96,13 @@ nlu:
     - the [first](answer_option) one
     - the [second](answer_option) one
     - the [third](answer_option) option
+    - b for sure
+    - my answer is a
+    - answer: c
+    - i'd pick b
+    - definitely c
+    - maybe b
+    - surely a
 
 - intent: show_result
   examples: |
@@ -84,6 +112,10 @@ nlu:
     - my results please
     - so what am i
     - final result
+    - tell me which dosha i am now
+    - what am i then
+    - reveal my result
+    - what's my final dosha
 
 - intent: bot_challenge
   examples: |
@@ -91,6 +123,11 @@ nlu:
     - are you human
     - who made you
     - what are you
+    - is this a chatbot
+    - are you a machine
+    - is anyone real here
+    - are you software
+    - what model are you
 
 - synonym: vata
   examples: |
@@ -129,3 +166,34 @@ nlu:
     - third
     - three
     - "3"
+
+- intent: out_of_scope
+  examples: |
+    - what is the population of india
+    - who wrote harry potter
+    - set an alarm for 7am
+    - what's the score of the game
+    - explain quantum physics
+    - how do i learn python
+    - convert 10 dollars to rupees
+    - what is machine learning
+    - send an email to my boss
+    - find me a hotel
+    - what is love
+    - tell me something interesting
+    - how far is the sun
+    - who is the richest person
+    - what medicine should i take for fever
+    - i broke my arm
+    - help me write a resume
+    - what's trending on twitter
+    - qwerty
+    - blah blah
+    - random stuff
+    - can you drive a car
+    - what is the meaning of life
+    - best phone to buy
+    - how to fix a flat tire
+    - what is photosynthesis
+    - how do i get a visa
+    - what is the speed of light

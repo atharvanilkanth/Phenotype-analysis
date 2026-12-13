@@ -30,6 +30,13 @@ from .preprocessing import preprocess
 KB_PATH = Path(__file__).resolve().parent.parent / "knowledge" / "ayurveda_kb.json"
 MIN_SIMILARITY = 0.08
 
+# Intent-aware retrieval: once the classifier knows whether the user asked what
+# something IS (ask_dosha_info) or what to DO (ask_recommendation), passages of the
+# matching kind get a boost. Without it, "what is kapha" reduces to the single token
+# "kapha" after stopword removal and the overview ties with the diet passages.
+INTENT_KIND = {"ask_dosha_info": "info", "ask_recommendation": "advice"}
+INTENT_BOOST = 1.3
+
 
 class Retriever:
     def __init__(self, kb_path: Path = KB_PATH):
@@ -44,12 +51,15 @@ class Retriever:
         )
         self.doc_matrix = self.vectorizer.fit_transform(corpus)
 
-    def retrieve(self, query: str, top_k: int = 2, dosha_filter: str = None) -> list:
+    def retrieve(self, query: str, top_k: int = 2, dosha_filter: str = None,
+                 intent: str = None) -> list:
         """Return up to top_k passages as dicts with a similarity score.
 
         dosha_filter lets the dialogue layer inject state: once the user's
         phenotype is known, recommendation queries are boosted toward that
         dosha's passages (retrieval conditioned on conversation context).
+        intent (optional) is the classified intent; passages of the matching
+        kind (info vs advice) are boosted.
         """
         q_vec = self.vectorizer.transform([query])
         sims = cosine_similarity(q_vec, self.doc_matrix)[0]
@@ -67,15 +77,17 @@ class Retriever:
                 score *= 1.6  # explicit-mention boost
             if dosha_filter and doc["dosha"] == dosha_filter:
                 score *= 1.5  # conversation-context boost
+            if intent and doc.get("kind") == INTENT_KIND.get(intent):
+                score *= INTENT_BOOST  # info vs advice, from the classified intent
             results.append({**doc, "score": round(score, 4)})
 
         results.sort(key=lambda d: d["score"], reverse=True)
         results = [r for r in results if r["score"] >= MIN_SIMILARITY]
         return results[:top_k]
 
-    def answer(self, query: str, dosha_filter: str = None) -> str:
+    def answer(self, query: str, dosha_filter: str = None, intent: str = None) -> str:
         """Grounded answer: extract the best passages and cite them."""
-        hits = self.retrieve(query, top_k=2, dosha_filter=dosha_filter)
+        hits = self.retrieve(query, top_k=2, dosha_filter=dosha_filter, intent=intent)
         if not hits:
             return (
                 "I could not find that in my Ayurveda knowledge base. "

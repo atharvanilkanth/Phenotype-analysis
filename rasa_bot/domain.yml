@@ -9,6 +9,7 @@ intents:
   - provide_answer
   - show_result
   - bot_challenge
+  - out_of_scope
   - nlu_fallback
 
 entities:
