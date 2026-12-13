@@ -1,0 +1,31 @@
+# RASA pipeline for the Dosha Phenotype bot (Rasa 3.x)
+# Mirrors the standalone engine: dual word+char featurization, an ML intent
+# classifier, and a confidence-threshold fallback.
+recipe: default.v1
+language: en
+
+pipeline:
+  - name: WhitespaceTokenizer
+  - name: RegexFeaturizer
+  - name: LexicalSyntacticFeaturizer
+  - name: CountVectorsFeaturizer            # word-level features
+  - name: CountVectorsFeaturizer            # char-level features for typos
+    analyzer: char_wb                       #   ("kafff" still matches kapha)
+    min_ngram: 2
+    max_ngram: 4
+  - name: DIETClassifier                    # joint intent + entity model
+    epochs: 100
+    constrain_similarities: true
+  - name: EntitySynonymMapper               # vat/vaat/kaff -> canonical names
+  - name: ResponseSelector
+    epochs: 100
+  - name: FallbackClassifier                # route low confidence to fallback
+    threshold: 0.35
+    ambiguity_threshold: 0.1
+
+policies:
+  - name: MemoizationPolicy
+  - name: RulePolicy                        # deterministic rules + forms
+  - name: TEDPolicy
+    max_history: 6
+    epochs: 100

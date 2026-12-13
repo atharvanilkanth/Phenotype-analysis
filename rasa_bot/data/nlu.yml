@@ -1,0 +1,131 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey there
+    - namaste
+    - good morning
+    - hello bot
+    - good evening
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - thanks bye
+    - that is all
+    - im done
+
+- intent: start_assessment
+  examples: |
+    - i want to know my dosha
+    - start the assessment
+    - what is my body type
+    - find my phenotype
+    - determine my prakriti
+    - take the quiz
+    - assess my dosha
+    - check my constitution
+    - what dosha am i
+    - am i [vata](dosha) [pitta](dosha) or [kapha](dosha)
+    - start dosha quiz
+    - analyze my phenotype
+
+- intent: ask_dosha_info
+  examples: |
+    - what is [vata](dosha)
+    - tell me about [pitta](dosha)
+    - explain [kapha](dosha)
+    - what is a dosha
+    - what does [vat](dosha) mean
+    - describe [pitta](dosha) dosha
+    - what are the three doshas
+    - explain [vata](dosha) [pitta](dosha) [kapha](dosha)
+    - what is prakriti
+    - difference between [vata](dosha) and [pitta](dosha)
+    - characteristics of [kaff](dosha)
+    - how is prakriti assessed
+
+- intent: ask_recommendation
+  examples: |
+    - what should i eat for [vata](dosha)
+    - diet for [pitta](dosha)
+    - how to balance [kapha](dosha)
+    - food recommendations for my dosha
+    - how do i reduce [pit](dosha)
+    - lifestyle tips for [vaat](dosha)
+    - what exercise suits [kapha](dosha)
+    - remedies for [kapha](dosha) imbalance
+    - give me diet advice
+
+- intent: provide_answer
+  examples: |
+    - [a](answer_option)
+    - [b](answer_option)
+    - [c](answer_option)
+    - option [a](answer_option)
+    - option [b](answer_option)
+    - i pick [a](answer_option)
+    - i choose [b](answer_option)
+    - definitely [a](answer_option)
+    - the [first](answer_option) one
+    - the [second](answer_option) one
+    - the [third](answer_option) option
+
+- intent: show_result
+  examples: |
+    - show my result
+    - what is my dosha then
+    - give me my phenotype
+    - my results please
+    - so what am i
+    - final result
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot
+    - are you human
+    - who made you
+    - what are you
+
+- synonym: vata
+  examples: |
+    - vat
+    - vaat
+    - vatta
+    - vayu
+
+- synonym: pitta
+  examples: |
+    - pit
+    - pitt
+    - pita
+
+- synonym: kapha
+  examples: |
+    - kaf
+    - kaff
+    - kafff
+    - kaph
+
+- synonym: a
+  examples: |
+    - first
+    - one
+    - "1"
+
+- synonym: b
+  examples: |
+    - second
+    - two
+    - "2"
+
+- synonym: c
+  examples: |
+    - third
+    - three
+    - "3"

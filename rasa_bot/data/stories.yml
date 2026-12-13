@@ -1,0 +1,46 @@
+version: "3.1"
+
+stories:
+- story: happy path full assessment
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: start_assessment
+    - action: assessment_form
+    - active_loop: assessment_form
+    - active_loop: null
+    - action: action_compute_phenotype
+    - intent: goodbye
+    - action: utter_goodbye
+
+- story: info first then assessment
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: ask_dosha_info
+    - action: action_answer_from_kb
+    - intent: start_assessment
+    - action: assessment_form
+    - active_loop: assessment_form
+    - active_loop: null
+    - action: action_compute_phenotype
+
+- story: digression during the form
+  steps:
+    - intent: start_assessment
+    - action: assessment_form
+    - active_loop: assessment_form
+    - intent: ask_dosha_info
+    - action: action_answer_from_kb
+    - action: assessment_form
+    - active_loop: assessment_form
+    - active_loop: null
+    - action: action_compute_phenotype
+
+- story: recommendations after result
+  steps:
+    - action: action_compute_phenotype
+    - intent: ask_recommendation
+    - action: action_answer_from_kb
+    - intent: goodbye
+    - action: utter_goodbye

@@ -1,0 +1,85 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - start_assessment
+  - ask_dosha_info
+  - ask_recommendation
+  - provide_answer
+  - show_result
+  - bot_challenge
+  - nlu_fallback
+
+entities:
+  - dosha
+  - answer_option
+
+slots:
+  # One slot per questionnaire item, filled by the assessment form.
+  q_frame:    {type: text, mappings: [{type: from_entity, entity: answer_option, conditions: [{active_loop: assessment_form, requested_slot: q_frame}]}]}
+  q_skin:     {type: text, mappings: [{type: from_entity, entity: answer_option, conditions: [{active_loop: assessment_form, requested_slot: q_skin}]}]}
+  q_appetite: {type: text, mappings: [{type: from_entity, entity: answer_option, conditions: [{active_loop: assessment_form, requested_slot: q_appetite}]}]}
+  q_sleep:    {type: text, mappings: [{type: from_entity, entity: answer_option, conditions: [{active_loop: assessment_form, requested_slot: q_sleep}]}]}
+  q_energy:   {type: text, mappings: [{type: from_entity, entity: answer_option, conditions: [{active_loop: assessment_form, requested_slot: q_energy}]}]}
+  q_stress:   {type: text, mappings: [{type: from_entity, entity: answer_option, conditions: [{active_loop: assessment_form, requested_slot: q_stress}]}]}
+  q_weather:  {type: text, mappings: [{type: from_entity, entity: answer_option, conditions: [{active_loop: assessment_form, requested_slot: q_weather}]}]}
+  q_memory:   {type: text, mappings: [{type: from_entity, entity: answer_option, conditions: [{active_loop: assessment_form, requested_slot: q_memory}]}]}
+  q_speech:   {type: text, mappings: [{type: from_entity, entity: answer_option, conditions: [{active_loop: assessment_form, requested_slot: q_speech}]}]}
+  q_hair:     {type: text, mappings: [{type: from_entity, entity: answer_option, conditions: [{active_loop: assessment_form, requested_slot: q_hair}]}]}
+  phenotype:
+    type: text
+    influence_conversation: true
+    mappings: [{type: custom}]
+
+forms:
+  assessment_form:
+    required_slots:
+      - q_frame
+      - q_skin
+      - q_appetite
+      - q_sleep
+      - q_energy
+      - q_stress
+      - q_weather
+      - q_memory
+      - q_speech
+      - q_hair
+
+responses:
+  utter_greet:
+    - text: "Namaste! I can assess your Ayurvedic phenotype (Vata, Pitta, Kapha), explain the doshas, and share diet and lifestyle tips. Say 'start the assessment' to begin."
+  utter_goodbye:
+    - text: "Goodbye! Stay balanced."
+  utter_iamabot:
+    - text: "I am a RASA-powered chatbot. Intent classification routes your messages, a scoring engine computes your dosha phenotype, and a retrieval module grounds every answer in a vetted Ayurveda knowledge base."
+  utter_fallback:
+    - text: "Sorry, I did not quite get that. You can say 'start the assessment', ask 'what is pitta', or ask for 'diet tips for kapha'."
+  utter_ask_q_frame:
+    - text: "Q1/10. How would you describe your body frame?\n(a) Thin and light, hard to gain weight\n(b) Medium and athletic\n(c) Solid and sturdy, gains weight easily"
+  utter_ask_q_skin:
+    - text: "Q2/10. What best describes your skin?\n(a) Dry, rough, cool\n(b) Warm, oily T-zone, prone to redness\n(c) Smooth, thick, moist"
+  utter_ask_q_appetite:
+    - text: "Q3/10. Appetite and digestion?\n(a) Irregular, gas or bloating\n(b) Strong and sharp, irritable when meals are late\n(c) Slow but steady, can skip meals"
+  utter_ask_q_sleep:
+    - text: "Q4/10. How do you sleep?\n(a) Light and interrupted\n(b) Moderate and sound\n(c) Deep and long, hard to wake"
+  utter_ask_q_energy:
+    - text: "Q5/10. Energy pattern?\n(a) Bursts, then tired\n(b) Strong and purposeful\n(c) Steady endurance, slow to start"
+  utter_ask_q_stress:
+    - text: "Q6/10. Under stress you become:\n(a) Anxious or worried\n(b) Irritable or impatient\n(c) Withdrawn or sluggish"
+  utter_ask_q_weather:
+    - text: "Q7/10. Which weather bothers you most?\n(a) Cold, dry, windy\n(b) Hot and humid\n(c) Cold, damp, cloudy"
+  utter_ask_q_memory:
+    - text: "Q8/10. Memory and learning?\n(a) Learn fast, forget fast\n(b) Sharp and precise\n(c) Learn slowly, rarely forget"
+  utter_ask_q_speech:
+    - text: "Q9/10. How do you usually speak?\n(a) Fast and talkative\n(b) Clear, direct, sometimes sharp\n(c) Calm, slow, measured"
+  utter_ask_q_hair:
+    - text: "Q10/10. What best describes your hair?\n(a) Dry, frizzy, brittle\n(b) Fine, oily, early graying\n(c) Thick, wavy, lustrous"
+
+actions:
+  - action_compute_phenotype
+  - action_answer_from_kb
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
