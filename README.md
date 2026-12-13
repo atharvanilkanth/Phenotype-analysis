@@ -4,7 +4,7 @@ An NLP chatbot that determines a person's Ayurvedic constitutional phenotype
 (prakriti) through a guided 10-question assessment, and answers Ayurveda
 questions with retrieval-grounded responses from a curated knowledge base.
 
-**Live demo:** _add your Streamlit link here after deploying_
+**Live demo: [phenotype-analysis-at.streamlit.app](https://phenotype-analysis-at.streamlit.app)**
 
 <img src="docs/demo.png" alt="The chatbot starting the 10-question assessment" width="600">
 
