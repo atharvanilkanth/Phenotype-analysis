@@ -73,7 +73,8 @@ class ActionAnswerFromKB(Action):
             if d in phenotype.lower():
                 dosha_filter = d
                 break
+        intent = (tracker.latest_message.get("intent") or {}).get("name")
         dispatcher.utter_message(
-            text=_retriever.answer(query, dosha_filter=dosha_filter)
+            text=_retriever.answer(query, dosha_filter=dosha_filter, intent=intent)
         )
         return []

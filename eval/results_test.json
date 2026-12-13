@@ -1,0 +1,232 @@
+{
+  "split": "test",
+  "threshold": 0.35,
+  "intents": {
+    "n": 143,
+    "accuracy": 0.8182,
+    "macro_f1": 0.8364,
+    "in_scope_accuracy": 0.8033,
+    "false_fallback_rate": 0.1639,
+    "out_of_scope_caught": 0.9048,
+    "confident_errors": 6,
+    "per_intent": {
+      "ask_dosha_info": 0.889,
+      "ask_recommendation": 0.889,
+      "bot_challenge": 0.75,
+      "fallback": 0.905,
+      "goodbye": 0.643,
+      "greet": 0.643,
+      "provide_answer": 0.812,
+      "show_result": 0.923,
+      "start_assessment": 0.824
+    },
+    "errors": [
+      {
+        "text": "heyy whats up",
+        "gold": "greet",
+        "pred": "fallback",
+        "conf": 0.24
+      },
+      {
+        "text": "hola",
+        "gold": "greet",
+        "pred": "fallback",
+        "conf": 0.33
+      },
+      {
+        "text": "namaskar",
+        "gold": "greet",
+        "pred": "fallback",
+        "conf": 0.27
+      },
+      {
+        "text": "sup",
+        "gold": "greet",
+        "pred": "fallback",
+        "conf": 0.25
+      },
+      {
+        "text": "greetings",
+        "gold": "greet",
+        "pred": "fallback",
+        "conf": 0.31
+      },
+      {
+        "text": "gotta go",
+        "gold": "goodbye",
+        "pred": "fallback",
+        "conf": 0.18
+      },
+      {
+        "text": "good night",
+        "gold": "goodbye",
+        "pred": "greet",
+        "conf": 0.62
+      },
+      {
+        "text": "cya",
+        "gold": "goodbye",
+        "pred": "provide_answer",
+        "conf": 0.49
+      },
+      {
+        "text": "end chat",
+        "gold": "goodbye",
+        "pred": "fallback",
+        "conf": 0.2
+      },
+      {
+        "text": "I'm finished",
+        "gold": "goodbye",
+        "pred": "fallback",
+        "conf": 0.22
+      },
+      {
+        "text": "which dosha do I have?",
+        "gold": "start_assessment",
+        "pred": "fallback",
+        "conf": 0.33
+      },
+      {
+        "text": "test me",
+        "gold": "start_assessment",
+        "pred": "fallback",
+        "conf": 0.32
+      },
+      {
+        "text": "run the questionnaire",
+        "gold": "start_assessment",
+        "pred": "fallback",
+        "conf": 0.37
+      },
+      {
+        "text": "what causes kapha imbalance",
+        "gold": "ask_dosha_info",
+        "pred": "ask_recommendation",
+        "conf": 0.45
+      },
+      {
+        "text": "how do you assess prakriti",
+        "gold": "ask_dosha_info",
+        "pred": "fallback",
+        "conf": 0.28
+      },
+      {
+        "text": "what spices help kapha",
+        "gold": "ask_recommendation",
+        "pred": "ask_dosha_info",
+        "conf": 0.41
+      },
+      {
+        "text": "what can I do to feel less sluggish as a kapha",
+        "gold": "ask_recommendation",
+        "pred": "fallback",
+        "conf": 0.39
+      },
+      {
+        "text": "b please",
+        "gold": "provide_answer",
+        "pred": "fallback",
+        "conf": 0.28
+      },
+      {
+        "text": "a i guess",
+        "gold": "provide_answer",
+        "pred": "fallback",
+        "conf": 0.28
+      },
+      {
+        "text": "go with b",
+        "gold": "provide_answer",
+        "pred": "fallback",
+        "conf": 0.34
+      },
+      {
+        "text": "what's the verdict",
+        "gold": "show_result",
+        "pred": "fallback",
+        "conf": 0.51
+      },
+      {
+        "text": "am I talking to a robot",
+        "gold": "bot_challenge",
+        "pred": "fallback",
+        "conf": 0.27
+      },
+      {
+        "text": "r u human",
+        "gold": "bot_challenge",
+        "pred": "fallback",
+        "conf": 0.25
+      },
+      {
+        "text": "is this automated",
+        "gold": "bot_challenge",
+        "pred": "fallback",
+        "conf": 0.33
+      },
+      {
+        "text": "how to cook pasta",
+        "gold": "fallback",
+        "pred": "ask_recommendation",
+        "conf": 0.5
+      },
+      {
+        "text": "can you help with my homework",
+        "gold": "fallback",
+        "pred": "start_assessment",
+        "conf": 0.43
+      }
+    ]
+  },
+  "retrieval": {
+    "n_in_kb": 30,
+    "top1": 0.9,
+    "recall_at_2": 0.9667,
+    "n_out_of_kb": 5,
+    "out_of_kb_refused": 0.6,
+    "misses": [
+      {
+        "query": "which workouts suit kapha",
+        "expected": [
+          "kapha_balance"
+        ],
+        "got": [
+          "kapha_diet",
+          "kapha_balance"
+        ]
+      },
+      {
+        "query": "how do I know if I have a dual constitution",
+        "expected": [
+          "dual_doshas"
+        ],
+        "got": [
+          "dosha_concept",
+          "dual_doshas"
+        ]
+      },
+      {
+        "query": "how should I change my routine with the seasons",
+        "expected": [
+          "dual_doshas"
+        ],
+        "got": []
+      },
+      {
+        "query": "can ayurveda cure diabetes",
+        "expected": "no answer",
+        "got": [
+          "dosha_concept"
+        ]
+      },
+      {
+        "query": "is ayurvedic medicine safe during pregnancy",
+        "expected": "no answer",
+        "got": [
+          "prakriti_assessment"
+        ]
+      }
+    ]
+  }
+}

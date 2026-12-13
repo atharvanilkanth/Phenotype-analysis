@@ -71,7 +71,7 @@ class DialogueManager:
                     return self._finish_assessment()
                 return self._ask_current_question()
             if intent in ("ask_dosha_info", "ask_recommendation"):
-                info = self.rag.answer(text, dosha_filter=self._dominant_dosha())
+                info = self.rag.answer(text, dosha_filter=self._dominant_dosha(), intent=intent)
                 return info + "\n\nBack to the assessment.\n" + self._ask_current_question()
             if intent == "show_result":
                 self.q_pointer = None
@@ -97,7 +97,7 @@ class DialogueManager:
             return ("Great, let us determine your prakriti. Answer each question "
                     "with a, b, or c.\n\n" + self._ask_current_question())
         if intent in ("ask_dosha_info", "ask_recommendation"):
-            return self.rag.answer(text, dosha_filter=self._dominant_dosha())
+            return self.rag.answer(text, dosha_filter=self._dominant_dosha(), intent=intent)
         if intent == "show_result":
             if self.last_result:
                 return format_result(self.last_result)
@@ -115,7 +115,8 @@ class DialogueManager:
         tips = ""
         if dosha:
             tips = "\n\n" + self.rag.answer(
-                f"how to balance {dosha} diet lifestyle", dosha_filter=dosha
+                f"how to balance {dosha} diet lifestyle", dosha_filter=dosha,
+                intent="ask_recommendation",
             )
         return summary + tips
 

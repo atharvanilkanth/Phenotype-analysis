@@ -1,0 +1,143 @@
+{"text": "hii", "intent": "greet"}
+{"text": "Hello!", "intent": "greet"}
+{"text": "hey bot", "intent": "greet"}
+{"text": "heyy whats up", "intent": "greet"}
+{"text": "good afternoon", "intent": "greet"}
+{"text": "hola", "intent": "greet"}
+{"text": "namaskar", "intent": "greet"}
+{"text": "hi, anyone there?", "intent": "greet"}
+{"text": "morning!", "intent": "greet"}
+{"text": "hello there friend", "intent": "greet"}
+{"text": "sup", "intent": "greet"}
+{"text": "greetings", "intent": "greet"}
+{"text": "hey hey", "intent": "greet"}
+{"text": "helo", "intent": "greet"}
+{"text": "ok bye", "intent": "goodbye"}
+{"text": "thank you, goodbye", "intent": "goodbye"}
+{"text": "gotta go", "intent": "goodbye"}
+{"text": "see ya", "intent": "goodbye"}
+{"text": "bye bye", "intent": "goodbye"}
+{"text": "that's it for today", "intent": "goodbye"}
+{"text": "I'm leaving now", "intent": "goodbye"}
+{"text": "good night", "intent": "goodbye"}
+{"text": "thanks, that's all I needed", "intent": "goodbye"}
+{"text": "later!", "intent": "goodbye"}
+{"text": "cya", "intent": "goodbye"}
+{"text": "end chat", "intent": "goodbye"}
+{"text": "ok thats enough", "intent": "goodbye"}
+{"text": "I'm finished", "intent": "goodbye"}
+{"text": "can I take the dosha test", "intent": "start_assessment"}
+{"text": "lets start", "intent": "start_assessment"}
+{"text": "begin assessment", "intent": "start_assessment"}
+{"text": "I want to know my prakriti", "intent": "start_assessment"}
+{"text": "which dosha do I have?", "intent": "start_assessment"}
+{"text": "start quiz pls", "intent": "start_assessment"}
+{"text": "find out my body constitution", "intent": "start_assessment"}
+{"text": "test me", "intent": "start_assessment"}
+{"text": "what's my ayurvedic body type", "intent": "start_assessment"}
+{"text": "am I kapha?", "intent": "start_assessment"}
+{"text": "figure out my dosha please", "intent": "start_assessment"}
+{"text": "run the questionnaire", "intent": "start_assessment"}
+{"text": "I'd like to do the prakriti quiz", "intent": "start_assessment"}
+{"text": "let's do the test", "intent": "start_assessment"}
+{"text": "can you analyse my constitution", "intent": "start_assessment"}
+{"text": "determine my body type for me", "intent": "start_assessment"}
+{"text": "start", "intent": "start_assessment"}
+{"text": "what does pitta mean", "intent": "ask_dosha_info"}
+{"text": "explain what vata is", "intent": "ask_dosha_info"}
+{"text": "what's kapha", "intent": "ask_dosha_info"}
+{"text": "tell me more about the doshas", "intent": "ask_dosha_info"}
+{"text": "what are vata people like", "intent": "ask_dosha_info"}
+{"text": "characteristics of a pitta person", "intent": "ask_dosha_info"}
+{"text": "what is vikriti", "intent": "ask_dosha_info"}
+{"text": "how is vata different from kapha", "intent": "ask_dosha_info"}
+{"text": "what elements make up pitta", "intent": "ask_dosha_info"}
+{"text": "what is tridoshic", "intent": "ask_dosha_info"}
+{"text": "what does dual dosha mean", "intent": "ask_dosha_info"}
+{"text": "what causes kapha imbalance", "intent": "ask_dosha_info"}
+{"text": "info on vaat dosha", "intent": "ask_dosha_info"}
+{"text": "what are the 3 doshas?", "intent": "ask_dosha_info"}
+{"text": "describe a kapha personality", "intent": "ask_dosha_info"}
+{"text": "what aggravates pitta", "intent": "ask_dosha_info"}
+{"text": "how do you assess prakriti", "intent": "ask_dosha_info"}
+{"text": "what is ayurveda prakriti", "intent": "ask_dosha_info"}
+{"text": "what foods are good for pitta", "intent": "ask_recommendation"}
+{"text": "diet tips for kapha", "intent": "ask_recommendation"}
+{"text": "how can I calm my vata", "intent": "ask_recommendation"}
+{"text": "what should pitta types avoid eating", "intent": "ask_recommendation"}
+{"text": "best exercise for vata", "intent": "ask_recommendation"}
+{"text": "how to reduce kapha in winter", "intent": "ask_recommendation"}
+{"text": "is coffee ok for pitta", "intent": "ask_recommendation"}
+{"text": "what breakfast suits kapha", "intent": "ask_recommendation"}
+{"text": "foods to avoid for vata", "intent": "ask_recommendation"}
+{"text": "how do I balance my dosha", "intent": "ask_recommendation"}
+{"text": "suggest a daily routine for vata", "intent": "ask_recommendation"}
+{"text": "remedies for high pitta", "intent": "ask_recommendation"}
+{"text": "what spices help kapha", "intent": "ask_recommendation"}
+{"text": "should a vata person eat salads", "intent": "ask_recommendation"}
+{"text": "lifestyle advice for pitta", "intent": "ask_recommendation"}
+{"text": "how to pacify kaf", "intent": "ask_recommendation"}
+{"text": "diet plan for my body type", "intent": "ask_recommendation"}
+{"text": "what can I do to feel less sluggish as a kapha", "intent": "ask_recommendation"}
+{"text": "A", "intent": "provide_answer"}
+{"text": "B.", "intent": "provide_answer"}
+{"text": "c!", "intent": "provide_answer"}
+{"text": "option C", "intent": "provide_answer"}
+{"text": "i'd say a", "intent": "provide_answer"}
+{"text": "the first", "intent": "provide_answer"}
+{"text": "second option", "intent": "provide_answer"}
+{"text": "b please", "intent": "provide_answer"}
+{"text": "it's c", "intent": "provide_answer"}
+{"text": "probably a", "intent": "provide_answer"}
+{"text": "the last one", "intent": "provide_answer"}
+{"text": "answer is b", "intent": "provide_answer"}
+{"text": "mostly c", "intent": "provide_answer"}
+{"text": "a i guess", "intent": "provide_answer"}
+{"text": "third one", "intent": "provide_answer"}
+{"text": "go with b", "intent": "provide_answer"}
+{"text": "show me my results", "intent": "show_result"}
+{"text": "whats my result", "intent": "show_result"}
+{"text": "tell me my phenotype now", "intent": "show_result"}
+{"text": "results?", "intent": "show_result"}
+{"text": "what did I get", "intent": "show_result"}
+{"text": "give me the final analysis", "intent": "show_result"}
+{"text": "show my dosha score", "intent": "show_result"}
+{"text": "what's the verdict", "intent": "show_result"}
+{"text": "display my result", "intent": "show_result"}
+{"text": "what was my outcome", "intent": "show_result"}
+{"text": "show me what you found", "intent": "show_result"}
+{"text": "my prakriti result please", "intent": "show_result"}
+{"text": "what's my score", "intent": "show_result"}
+{"text": "are you an AI", "intent": "bot_challenge"}
+{"text": "is this a real person", "intent": "bot_challenge"}
+{"text": "am I talking to a robot", "intent": "bot_challenge"}
+{"text": "who built you", "intent": "bot_challenge"}
+{"text": "what kind of bot are you", "intent": "bot_challenge"}
+{"text": "are you chatgpt", "intent": "bot_challenge"}
+{"text": "r u human", "intent": "bot_challenge"}
+{"text": "who created this chatbot", "intent": "bot_challenge"}
+{"text": "are you a real doctor", "intent": "bot_challenge"}
+{"text": "what are you exactly", "intent": "bot_challenge"}
+{"text": "are you a person or a program", "intent": "bot_challenge"}
+{"text": "is this automated", "intent": "bot_challenge"}
+{"text": "what's the weather in Athens", "intent": "fallback"}
+{"text": "can you book a doctor appointment", "intent": "fallback"}
+{"text": "tell me a joke", "intent": "fallback"}
+{"text": "who won the cricket match", "intent": "fallback"}
+{"text": "how do I reset my password", "intent": "fallback"}
+{"text": "what is 2+2", "intent": "fallback"}
+{"text": "recommend a movie", "intent": "fallback"}
+{"text": "I have chest pain what should I do", "intent": "fallback"}
+{"text": "translate this to hindi", "intent": "fallback"}
+{"text": "what time is it", "intent": "fallback"}
+{"text": "write me a poem", "intent": "fallback"}
+{"text": "how to cook pasta", "intent": "fallback"}
+{"text": "what is the capital of france", "intent": "fallback"}
+{"text": "can you help with my homework", "intent": "fallback"}
+{"text": "play some music", "intent": "fallback"}
+{"text": "how much does this cost", "intent": "fallback"}
+{"text": "asdfgh", "intent": "fallback"}
+{"text": "what's your favorite color", "intent": "fallback"}
+{"text": "news today", "intent": "fallback"}
+{"text": "where is the nearest pharmacy", "intent": "fallback"}
+{"text": "what is bitcoin", "intent": "fallback"}

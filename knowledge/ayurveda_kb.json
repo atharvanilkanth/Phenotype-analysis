@@ -4,73 +4,85 @@
       "id": "vata_overview",
       "dosha": "vata",
       "title": "Vata Dosha Overview",
-      "text": "Vata is composed of the elements air and ether. It governs movement in the body and mind, including breathing, circulation, nerve impulses, and elimination. People with dominant Vata tend to have a light, thin build, dry skin and hair, cold hands and feet, and variable appetite and digestion. Mentally they are quick, creative, and enthusiastic, but under stress they may become anxious, restless, or scattered. Vata is aggravated by cold, dry, windy conditions, irregular routines, travel, and overstimulation."
+      "text": "Vata is composed of the elements air and ether. It governs movement in the body and mind, including breathing, circulation, nerve impulses, and elimination. People with dominant Vata tend to have a light, thin build, dry skin and hair, cold hands and feet, and variable appetite and digestion. Mentally they are quick, creative, and enthusiastic, but under stress they may become anxious, restless, or scattered. Vata is aggravated by cold, dry, windy conditions, irregular routines, travel, and overstimulation.",
+      "kind": "info"
     },
     {
       "id": "pitta_overview",
       "dosha": "pitta",
       "title": "Pitta Dosha Overview",
-      "text": "Pitta is composed of the elements fire and water. It governs digestion, metabolism, body temperature, and transformation. People with dominant Pitta usually have a medium, athletic build, warm body temperature, strong appetite, and sharp digestion. They tend to have oily or sensitive skin that flushes easily and may gray or thin early. Mentally they are focused, ambitious, intelligent, and decisive, but under stress they may become irritable, impatient, critical, or angry. Pitta is aggravated by heat, spicy food, alcohol, competition, and overwork."
+      "text": "Pitta is composed of the elements fire and water. It governs digestion, metabolism, body temperature, and transformation. People with dominant Pitta usually have a medium, athletic build, warm body temperature, strong appetite, and sharp digestion. They tend to have oily or sensitive skin that flushes easily and may gray or thin early. Mentally they are focused, ambitious, intelligent, and decisive, but under stress they may become irritable, impatient, critical, or angry. Pitta is aggravated by heat, spicy food, alcohol, competition, and overwork.",
+      "kind": "info"
     },
     {
       "id": "kapha_overview",
       "dosha": "kapha",
       "title": "Kapha Dosha Overview",
-      "text": "Kapha is composed of the elements earth and water. It governs structure, stability, lubrication, and immunity. People with dominant Kapha tend to have a solid, sturdy build, smooth oily skin, thick hair, and steady energy. They gain weight easily and lose it slowly, sleep deeply, and have a slow but steady digestion. Mentally they are calm, patient, loyal, and compassionate, but under stress they may become lethargic, resistant to change, or withdrawn. Kapha is aggravated by cold damp weather, heavy sweet foods, oversleeping, and lack of exercise."
+      "text": "Kapha is composed of the elements earth and water. It governs structure, stability, lubrication, and immunity. People with dominant Kapha tend to have a solid, sturdy build, smooth oily skin, thick hair, and steady energy. They gain weight easily and lose it slowly, sleep deeply, and have a slow but steady digestion. Mentally they are calm, patient, loyal, and compassionate, but under stress they may become lethargic, resistant to change, or withdrawn. Kapha is aggravated by cold damp weather, heavy sweet foods, oversleeping, and lack of exercise.",
+      "kind": "info"
     },
     {
       "id": "vata_balance",
       "dosha": "vata",
       "title": "Balancing Vata",
-      "text": "To balance Vata, favor warmth, routine, and grounding. Eat warm, moist, cooked foods with healthy oils, such as soups, stews, cooked grains, and root vegetables. Favor sweet, sour, and salty tastes and reduce raw, cold, dry, and bitter foods. Keep a regular daily schedule for meals and sleep, practice gentle exercise like yoga or walking, use warm oil self massage (abhyanga), and reduce caffeine and overstimulation. Warm, calm, and consistent environments settle Vata."
+      "text": "To balance Vata, favor warmth, routine, and grounding. Eat warm, moist, cooked foods with healthy oils, such as soups, stews, cooked grains, and root vegetables. Favor sweet, sour, and salty tastes and reduce raw, cold, dry, and bitter foods. Keep a regular daily schedule for meals and sleep, practice gentle exercise like yoga or walking, use warm oil self massage (abhyanga), and reduce caffeine and overstimulation. Warm, calm, and consistent environments settle Vata.",
+      "kind": "advice"
     },
     {
       "id": "pitta_balance",
       "dosha": "pitta",
       "title": "Balancing Pitta",
-      "text": "To balance Pitta, favor coolness and moderation. Eat cooling, mildly spiced foods such as sweet fruits, leafy greens, cucumbers, grains, and dairy in moderation. Favor sweet, bitter, and astringent tastes and reduce hot spicy food, fried food, alcohol, and excessive caffeine. Avoid working through meals and take breaks from intense competition. Cooling activities like swimming, moonlight walks, and time in nature help. Practicing patience and non-judgment settles the Pitta mind."
+      "text": "To balance Pitta, favor coolness and moderation. Eat cooling, mildly spiced foods such as sweet fruits, leafy greens, cucumbers, grains, and dairy in moderation. Favor sweet, bitter, and astringent tastes and reduce hot spicy food, fried food, alcohol, and excessive caffeine. Avoid working through meals and take breaks from intense competition. Cooling activities like swimming, moonlight walks, and time in nature help. Practicing patience and non-judgment settles the Pitta mind.",
+      "kind": "advice"
     },
     {
       "id": "kapha_balance",
       "dosha": "kapha",
       "title": "Balancing Kapha",
-      "text": "To balance Kapha, favor lightness, warmth, and stimulation. Eat light, warm, and well spiced foods such as steamed vegetables, legumes, and astringent fruits. Favor pungent, bitter, and astringent tastes and reduce heavy, oily, cold, and sweet foods, especially dairy and fried food. Vigorous regular exercise is the single best Kapha remedy. Wake early, avoid daytime naps, seek variety and new experiences, and use dry massage and warming spices like ginger and black pepper."
+      "text": "To balance Kapha, favor lightness, warmth, and stimulation. Eat light, warm, and well spiced foods such as steamed vegetables, legumes, and astringent fruits. Favor pungent, bitter, and astringent tastes and reduce heavy, oily, cold, and sweet foods, especially dairy and fried food. Vigorous regular exercise is the single best Kapha remedy. Wake early, avoid daytime naps, seek variety and new experiences, and use dry massage and warming spices like ginger and black pepper.",
+      "kind": "advice"
     },
     {
       "id": "dosha_concept",
       "dosha": "general",
       "title": "What is a Dosha",
-      "text": "In Ayurveda, the three doshas Vata, Pitta, and Kapha are functional energies formed from the five elements: ether, air, fire, water, and earth. Every person is born with a unique proportion of the three doshas called prakriti, which is their constitutional phenotype. The current, possibly imbalanced, state is called vikriti. Most people have one or two dominant doshas. A dual constitution such as Vata-Pitta or Pitta-Kapha is common, and a balanced tridoshic constitution is rare. Knowing your prakriti helps tailor diet, exercise, and lifestyle."
+      "text": "In Ayurveda, the three doshas Vata, Pitta, and Kapha are functional energies formed from the five elements: ether, air, fire, water, and earth. Every person is born with a unique proportion of the three doshas called prakriti, which is their constitutional phenotype. The current, possibly imbalanced, state is called vikriti. Most people have one or two dominant doshas. A dual constitution such as Vata-Pitta or Pitta-Kapha is common, and a balanced tridoshic constitution is rare. Knowing your prakriti helps tailor diet, exercise, and lifestyle.",
+      "kind": "info"
     },
     {
       "id": "prakriti_assessment",
       "dosha": "general",
       "title": "How Prakriti is Assessed",
-      "text": "Traditional prakriti assessment examines stable lifelong traits rather than temporary states: body frame, weight tendency, skin and hair quality, appetite and digestion strength, sleep pattern, energy pattern, memory style, speech, reaction to weather, and emotional tendencies under stress. Questionnaire based assessment assigns each answer to Vata, Pitta, or Kapha and computes the proportion of each. Modern research groups have correlated prakriti classifications with genomic and physiological markers, which is why prakriti is sometimes described as an Ayurvedic phenotype."
+      "text": "Traditional prakriti assessment examines stable lifelong traits rather than temporary states: body frame, weight tendency, skin and hair quality, appetite and digestion strength, sleep pattern, energy pattern, memory style, speech, reaction to weather, and emotional tendencies under stress. Questionnaire based assessment assigns each answer to Vata, Pitta, or Kapha and computes the proportion of each. Modern research groups have correlated prakriti classifications with genomic and physiological markers, which is why prakriti is sometimes described as an Ayurvedic phenotype.",
+      "kind": "info"
     },
     {
       "id": "vata_diet",
       "dosha": "vata",
       "title": "Vata Diet Details",
-      "text": "A Vata pacifying diet emphasizes warm cooked food, good fats like ghee and sesame oil, warm milk, rice, wheat, oats, cooked root vegetables, ripe sweet fruits, and warming spices such as ginger, cinnamon, and cumin. Reduce dry crackers, raw salads, cold drinks, carbonated drinks, and stimulants. Eat at regular times and avoid skipping meals, because irregular eating strongly aggravates Vata."
+      "text": "A Vata pacifying diet emphasizes warm cooked food, good fats like ghee and sesame oil, warm milk, rice, wheat, oats, cooked root vegetables, ripe sweet fruits, and warming spices such as ginger, cinnamon, and cumin. Reduce dry crackers, raw salads, cold drinks, carbonated drinks, and stimulants. Eat at regular times and avoid skipping meals, because irregular eating strongly aggravates Vata.",
+      "kind": "advice"
     },
     {
       "id": "pitta_diet",
       "dosha": "pitta",
       "title": "Pitta Diet Details",
-      "text": "A Pitta pacifying diet emphasizes cooling foods: sweet ripe fruits like melons and grapes, cucumber, cilantro, coconut, leafy greens, basmati rice, oats, and moderate dairy such as milk and ghee. Reduce chili, garlic, sour fermented foods, red meat, alcohol, coffee, and deep fried food. Avoid eating when angry and do not skip meals, because an empty stomach sharpens Pitta irritability."
+      "text": "A Pitta pacifying diet emphasizes cooling foods: sweet ripe fruits like melons and grapes, cucumber, cilantro, coconut, leafy greens, basmati rice, oats, and moderate dairy such as milk and ghee. Reduce chili, garlic, sour fermented foods, red meat, alcohol, coffee, and deep fried food. Avoid eating when angry and do not skip meals, because an empty stomach sharpens Pitta irritability.",
+      "kind": "advice"
     },
     {
       "id": "kapha_diet",
       "dosha": "kapha",
       "title": "Kapha Diet Details",
-      "text": "A Kapha pacifying diet emphasizes light, dry, and warm foods: barley, millet, buckwheat, legumes, steamed vegetables, apples, pomegranates, and plenty of pungent spices like black pepper, ginger, turmeric, and mustard seed. Reduce cheese, yogurt, ice cream, fried food, excess salt, sweets, and cold drinks. A light or skipped breakfast often suits strong Kapha, and honey in warm water is a classical Kapha remedy."
+      "text": "A Kapha pacifying diet emphasizes light, dry, and warm foods: barley, millet, buckwheat, legumes, steamed vegetables, apples, pomegranates, and plenty of pungent spices like black pepper, ginger, turmeric, and mustard seed. Reduce cheese, yogurt, ice cream, fried food, excess salt, sweets, and cold drinks. A light or skipped breakfast often suits strong Kapha, and honey in warm water is a classical Kapha remedy.",
+      "kind": "advice"
     },
     {
       "id": "dual_doshas",
       "dosha": "general",
       "title": "Dual Dosha Constitutions",
-      "text": "When two doshas score within a close margin of each other, the constitution is considered dual, such as Vata-Pitta, Pitta-Kapha, or Vata-Kapha. Dual types show traits of both doshas and should adjust lifestyle seasonally: for example a Vata-Pitta person favors Pitta pacifying choices in hot summer and Vata pacifying choices in cold windy winter. When all three doshas are nearly equal the constitution is tridoshic, which is rare and considered naturally resilient when balanced."
+      "text": "When two doshas score within a close margin of each other, the constitution is considered dual, such as Vata-Pitta, Pitta-Kapha, or Vata-Kapha. Dual types show traits of both doshas and should adjust lifestyle seasonally: for example a Vata-Pitta person favors Pitta pacifying choices in hot summer and Vata pacifying choices in cold windy winter. When all three doshas are nearly equal the constitution is tridoshic, which is rare and considered naturally resilient when balanced.",
+      "kind": "info"
     }
   ]
 }

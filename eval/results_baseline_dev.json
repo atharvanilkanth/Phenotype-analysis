@@ -1,0 +1,112 @@
+{
+  "split": "dev",
+  "threshold": 0.35,
+  "intents": {
+    "n": 77,
+    "accuracy": 0.8312,
+    "macro_f1": 0.8512,
+    "in_scope_accuracy": 0.875,
+    "false_fallback_rate": 0.0938,
+    "out_of_scope_caught": 0.6154,
+    "confident_errors": 7,
+    "per_intent": {
+      "ask_dosha_info": 0.889,
+      "ask_recommendation": 1.0,
+      "bot_challenge": 0.833,
+      "fallback": 0.615,
+      "goodbye": 0.625,
+      "greet": 1.0,
+      "provide_answer": 0.75,
+      "show_result": 0.857,
+      "start_assessment": 1.0
+    },
+    "errors": [
+      {
+        "text": "goodnight",
+        "gold": "goodbye",
+        "pred": "fallback",
+        "conf": 0.29
+      },
+      {
+        "text": "take care",
+        "gold": "goodbye",
+        "pred": "start_assessment",
+        "conf": 0.4
+      },
+      {
+        "text": "logging off",
+        "gold": "goodbye",
+        "pred": "fallback",
+        "conf": 0.25
+      },
+      {
+        "text": "how does kapha affect the mind",
+        "gold": "ask_dosha_info",
+        "pred": "fallback",
+        "conf": 0.31
+      },
+      {
+        "text": "a for sure",
+        "gold": "provide_answer",
+        "pred": "ask_recommendation",
+        "conf": 0.81
+      },
+      {
+        "text": "my answer is c",
+        "gold": "provide_answer",
+        "pred": "fallback",
+        "conf": 0.31
+      },
+      {
+        "text": "tell me what I am",
+        "gold": "show_result",
+        "pred": "fallback",
+        "conf": 0.33
+      },
+      {
+        "text": "is this a bot",
+        "gold": "bot_challenge",
+        "pred": "fallback",
+        "conf": 0.25
+      },
+      {
+        "text": "what is the stock price of apple",
+        "gold": "fallback",
+        "pred": "ask_dosha_info",
+        "conf": 0.74
+      },
+      {
+        "text": "what's 5 times 7",
+        "gold": "fallback",
+        "pred": "ask_dosha_info",
+        "conf": 0.38
+      },
+      {
+        "text": "fix my code",
+        "gold": "fallback",
+        "pred": "start_assessment",
+        "conf": 0.61
+      },
+      {
+        "text": "what day is it",
+        "gold": "fallback",
+        "pred": "ask_dosha_info",
+        "conf": 0.6
+      },
+      {
+        "text": "tell me about the moon",
+        "gold": "fallback",
+        "pred": "ask_dosha_info",
+        "conf": 0.44
+      }
+    ]
+  },
+  "retrieval": {
+    "n_in_kb": 12,
+    "top1": 1.0,
+    "recall_at_2": 1.0,
+    "n_out_of_kb": 3,
+    "out_of_kb_refused": 1.0,
+    "misses": []
+  }
+}

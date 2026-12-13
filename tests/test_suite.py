@@ -125,6 +125,14 @@ def test_context_boost_changes_ranking(rag):
     boosted = rag.retrieve("what should i eat", top_k=1, dosha_filter="kapha")
     assert boosted[0]["dosha"] == "kapha" or boosted[0]["score"] >= neutral[0]["score"]
 
+def test_intent_aware_retrieval_prefers_overview_for_info_questions(rag):
+    # "what is kapha" is just "kapha" after stopword removal; the classified intent
+    # (ask_dosha_info) should put the overview above the diet and balance passages.
+    hits = rag.retrieve("what is kapha", intent="ask_dosha_info")
+    assert hits[0]["id"] == "kapha_overview"
+    advice = rag.retrieve("what is kapha", intent="ask_recommendation")
+    assert advice[0]["kind"] == "advice"
+
 def test_answer_cites_source(rag):
     ans = rag.answer("how to balance vata")
     assert "(Source:" in ans

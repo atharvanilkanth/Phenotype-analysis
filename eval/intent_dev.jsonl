@@ -1,0 +1,77 @@
+{"text": "hi bot", "intent": "greet"}
+{"text": "hello again", "intent": "greet"}
+{"text": "hey!!", "intent": "greet"}
+{"text": "good morning there", "intent": "greet"}
+{"text": "namaste ji", "intent": "greet"}
+{"text": "yo bot", "intent": "greet"}
+{"text": "hiya", "intent": "greet"}
+{"text": "heyo", "intent": "greet"}
+{"text": "bye now", "intent": "goodbye"}
+{"text": "thanks a lot, bye", "intent": "goodbye"}
+{"text": "see you", "intent": "goodbye"}
+{"text": "ok I'm done here", "intent": "goodbye"}
+{"text": "goodnight", "intent": "goodbye"}
+{"text": "take care", "intent": "goodbye"}
+{"text": "that's all, thanks", "intent": "goodbye"}
+{"text": "logging off", "intent": "goodbye"}
+{"text": "start the dosha quiz", "intent": "start_assessment"}
+{"text": "I want to take the test", "intent": "start_assessment"}
+{"text": "what's my constitution", "intent": "start_assessment"}
+{"text": "assess me", "intent": "start_assessment"}
+{"text": "can you find my dosha", "intent": "start_assessment"}
+{"text": "let's begin", "intent": "start_assessment"}
+{"text": "am I pitta", "intent": "start_assessment"}
+{"text": "check which dosha I am", "intent": "start_assessment"}
+{"text": "do the prakriti test", "intent": "start_assessment"}
+{"text": "what is pitta dosha", "intent": "ask_dosha_info"}
+{"text": "explain the kapha type", "intent": "ask_dosha_info"}
+{"text": "what are the doshas made of", "intent": "ask_dosha_info"}
+{"text": "vata meaning", "intent": "ask_dosha_info"}
+{"text": "what is a vata pitta type", "intent": "ask_dosha_info"}
+{"text": "how does kapha affect the mind", "intent": "ask_dosha_info"}
+{"text": "what does prakriti mean", "intent": "ask_dosha_info"}
+{"text": "what happens when vata is out of balance", "intent": "ask_dosha_info"}
+{"text": "kapha vs pitta", "intent": "ask_dosha_info"}
+{"text": "foods for vata", "intent": "ask_recommendation"}
+{"text": "what to eat for kapha", "intent": "ask_recommendation"}
+{"text": "how to cool pitta", "intent": "ask_recommendation"}
+{"text": "tips for balancing vata", "intent": "ask_recommendation"}
+{"text": "what should I avoid as a kapha", "intent": "ask_recommendation"}
+{"text": "best diet for my dosha", "intent": "ask_recommendation"}
+{"text": "yoga for pitta", "intent": "ask_recommendation"}
+{"text": "how do I lower vata", "intent": "ask_recommendation"}
+{"text": "is milk good for kapha", "intent": "ask_recommendation"}
+{"text": "b", "intent": "provide_answer"}
+{"text": "option a please", "intent": "provide_answer"}
+{"text": "I think c", "intent": "provide_answer"}
+{"text": "the second", "intent": "provide_answer"}
+{"text": "first option", "intent": "provide_answer"}
+{"text": "c.", "intent": "provide_answer"}
+{"text": "a for sure", "intent": "provide_answer"}
+{"text": "my answer is c", "intent": "provide_answer"}
+{"text": "show results", "intent": "show_result"}
+{"text": "what's my dosha result", "intent": "show_result"}
+{"text": "give me the results now", "intent": "show_result"}
+{"text": "result please", "intent": "show_result"}
+{"text": "show me the outcome", "intent": "show_result"}
+{"text": "what is my final score", "intent": "show_result"}
+{"text": "tell me what I am", "intent": "show_result"}
+{"text": "are you a robot", "intent": "bot_challenge"}
+{"text": "is this a bot", "intent": "bot_challenge"}
+{"text": "who programmed you", "intent": "bot_challenge"}
+{"text": "are you alive", "intent": "bot_challenge"}
+{"text": "are you a chatbot", "intent": "bot_challenge"}
+{"text": "who owns you", "intent": "bot_challenge"}
+{"text": "what is the stock price of apple", "intent": "fallback"}
+{"text": "book a flight to delhi", "intent": "fallback"}
+{"text": "sing a song", "intent": "fallback"}
+{"text": "what's 5 times 7", "intent": "fallback"}
+{"text": "how tall is mount everest", "intent": "fallback"}
+{"text": "fix my code", "intent": "fallback"}
+{"text": "order pizza", "intent": "fallback"}
+{"text": "what day is it", "intent": "fallback"}
+{"text": "tell me about the moon", "intent": "fallback"}
+{"text": "my wifi is not working", "intent": "fallback"}
+{"text": "hmm", "intent": "fallback"}
+{"text": "who is the president", "intent": "fallback"}
+{"text": "lol", "intent": "fallback"}

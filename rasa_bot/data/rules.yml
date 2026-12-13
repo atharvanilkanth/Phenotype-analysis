@@ -21,6 +21,11 @@ rules:
     - intent: nlu_fallback
     - action: utter_fallback
 
+- rule: Decline off-topic messages
+  steps:
+    - intent: out_of_scope
+    - action: utter_fallback
+
 - rule: Answer dosha questions from knowledge base
   condition:
     - active_loop: null

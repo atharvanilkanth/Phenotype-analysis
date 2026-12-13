@@ -1,0 +1,58 @@
+{
+  "split": "dev",
+  "threshold": 0.35,
+  "intents": {
+    "n": 77,
+    "accuracy": 0.9481,
+    "macro_f1": 0.9578,
+    "in_scope_accuracy": 0.9531,
+    "false_fallback_rate": 0.0469,
+    "out_of_scope_caught": 0.9231,
+    "confident_errors": 1,
+    "per_intent": {
+      "ask_dosha_info": 0.889,
+      "ask_recommendation": 1.0,
+      "bot_challenge": 1.0,
+      "fallback": 0.923,
+      "goodbye": 0.875,
+      "greet": 1.0,
+      "provide_answer": 1.0,
+      "show_result": 1.0,
+      "start_assessment": 0.889
+    },
+    "errors": [
+      {
+        "text": "logging off",
+        "gold": "goodbye",
+        "pred": "fallback",
+        "conf": 0.32
+      },
+      {
+        "text": "assess me",
+        "gold": "start_assessment",
+        "pred": "fallback",
+        "conf": 0.29
+      },
+      {
+        "text": "vata meaning",
+        "gold": "ask_dosha_info",
+        "pred": "fallback",
+        "conf": 0.29
+      },
+      {
+        "text": "tell me about the moon",
+        "gold": "fallback",
+        "pred": "ask_dosha_info",
+        "conf": 0.36
+      }
+    ]
+  },
+  "retrieval": {
+    "n_in_kb": 21,
+    "top1": 1.0,
+    "recall_at_2": 1.0,
+    "n_out_of_kb": 3,
+    "out_of_kb_refused": 1.0,
+    "misses": []
+  }
+}
