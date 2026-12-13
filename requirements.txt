@@ -1,0 +1,9 @@
+# Standalone engine, Streamlit demo and tests (lightweight)
+streamlit
+scikit-learn>=1.3
+numpy>=1.24
+pytest>=7.0
+
+# Production bot (install separately; heavy dependencies)
+# rasa>=3.6
+# rasa-sdk>=3.6

@@ -1,0 +1,59 @@
+version: "3.1"
+
+rules:
+- rule: Greet
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- rule: Goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- rule: Bot challenge
+  steps:
+    - intent: bot_challenge
+    - action: utter_iamabot
+
+- rule: Fallback on low confidence
+  steps:
+    - intent: nlu_fallback
+    - action: utter_fallback
+
+- rule: Answer dosha questions from knowledge base
+  condition:
+    - active_loop: null
+  steps:
+    - intent: ask_dosha_info
+    - action: action_answer_from_kb
+
+- rule: Answer recommendation questions from knowledge base
+  condition:
+    - active_loop: null
+  steps:
+    - intent: ask_recommendation
+    - action: action_answer_from_kb
+
+- rule: Start assessment form
+  steps:
+    - intent: start_assessment
+    - action: assessment_form
+    - active_loop: assessment_form
+
+- rule: Submit assessment form
+  condition:
+    - active_loop: assessment_form
+  steps:
+    - action: assessment_form
+    - active_loop: null
+    - slot_was_set:
+        - requested_slot: null
+    - action: action_compute_phenotype
+
+- rule: Show result on demand
+  condition:
+    - active_loop: null
+  steps:
+    - intent: show_result
+    - action: action_compute_phenotype
